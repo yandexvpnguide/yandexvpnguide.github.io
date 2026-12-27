@@ -1,0 +1,1 @@
+# yandexvpnguide.github.io
